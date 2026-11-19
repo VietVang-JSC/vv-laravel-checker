@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to this project will be documented in this file.
 
@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+### Fixed
+
+- Console output no longer claims `✔ All checks passed.` when checkers reported findings within the `--fail-on` threshold — it now says so explicitly.
+
+## [1.6.1] - 2026-11-13
+
+### Added
+
+- Real security-scan screenshot in the README and the EN/JA/VI docs pages.
 
 ### Fixed
 
@@ -793,9 +803,8 @@ and its documentation is verified by the build.
   deductions use the same weights.
 
 ### Changed (rebrand)
-- Renamed package `vietvang/quality-checker` → `rampart/laravel-checker` and
-  namespace `VietVang\QualityChecker` → `Rampart\QualityChecker` (all sources,
-  tests, docs, SARIF links). Locked LF line endings via `.gitattributes`.
+- Renamed the package and namespace to Rampart across all sources, tests, docs
+  and SARIF links. Locked LF line endings via `.gitattributes`.
 
 ### Changed (source hygiene)
 - PHPStan 1.12 (EOL) → 2.0; `treatPhpDocTypesAsCertain: false` (finder
